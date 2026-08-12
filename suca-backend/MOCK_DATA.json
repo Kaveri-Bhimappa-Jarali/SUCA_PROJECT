@@ -1,0 +1,1344 @@
+[
+    {
+        "id": 1,
+        "attendance_rate": 0.5621780831931538,
+        "quiz_attempts": 13,
+        "quiz_score_avg": 50.08891344263901,
+        "time_spent_on_platform": 8,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "web_development": 94.0,
+            "artificial_intelligence": 43.0
+        }
+    },
+    {
+        "id": 2,
+        "attendance_rate": 0.755621931064197,
+        "quiz_attempts": 5,
+        "quiz_score_avg": 93.34504186890969,
+        "time_spent_on_platform": 44,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "web_development": 77.0,
+            "database_management": 41.0,
+            "artificial_intelligence": 68.0
+        }
+    },
+    {
+        "id": 3,
+        "attendance_rate": 0.6673422621808724,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 42.56661147674885,
+        "time_spent_on_platform": 16,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "artificial_intelligence": 83.0,
+            "java": 22.0,
+            "web_development": 70.0
+        }
+    },
+    {
+        "id": 4,
+        "attendance_rate": 0.7762152770114458,
+        "quiz_attempts": 9,
+        "quiz_score_avg": 43.57783761419037,
+        "time_spent_on_platform": 4,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "database_management": 72.0,
+            "python": 21.0,
+            "artificial_intelligence": 79.0,
+            "web_development": 90.0,
+            "java": 63.0
+        }
+    },
+    {
+        "id": 5,
+        "attendance_rate": 0.6466238370778892,
+        "quiz_attempts": 3,
+        "quiz_score_avg": 90.01262211433301,
+        "time_spent_on_platform": 36,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "artificial_intelligence": 73.0,
+            "database_management": 23.0,
+            "web_development": 73.0,
+            "java": 82.0,
+            "python": 37.0
+        }
+    },
+    {
+        "id": 6,
+        "attendance_rate": 0.8425929763527802,
+        "quiz_attempts": 2,
+        "quiz_score_avg": 61.733262980099795,
+        "time_spent_on_platform": 36,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "web_development": 72.0,
+            "database_management": 43.0,
+            "java": 45.0,
+            "artificial_intelligence": 79.0
+        }
+    },
+    {
+        "id": 7,
+        "attendance_rate": 0.6798872582107739,
+        "quiz_attempts": 9,
+        "quiz_score_avg": 56.295042813724535,
+        "time_spent_on_platform": 45,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "database_management": 27.0,
+            "java": 82.0
+        }
+    },
+    {
+        "id": 8,
+        "attendance_rate": 0.8708229999183839,
+        "quiz_attempts": 1,
+        "quiz_score_avg": 79.12380740117575,
+        "time_spent_on_platform": 35,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "artificial_intelligence": 60.0,
+            "python": 47.0,
+            "database_management": 26.0,
+            "java": 92.0
+        }
+    },
+    {
+        "id": 9,
+        "attendance_rate": 0.7363086887792905,
+        "quiz_attempts": 2,
+        "quiz_score_avg": 45.24755640697262,
+        "time_spent_on_platform": 23,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "python": 54.0,
+            "artificial_intelligence": 84.0,
+            "java": 66.0,
+            "database_management": 22.0,
+            "web_development": 20.0
+        }
+    },
+    {
+        "id": 10,
+        "attendance_rate": 0.8052106648154111,
+        "quiz_attempts": 7,
+        "quiz_score_avg": 82.40319489750085,
+        "time_spent_on_platform": 39,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "python": 82.0,
+            "database_management": 71.0
+        }
+    },
+    {
+        "id": 11,
+        "attendance_rate": 0.6942929003834686,
+        "quiz_attempts": 4,
+        "quiz_score_avg": 89.91615606593513,
+        "time_spent_on_platform": 23,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "web_development": 90.0,
+            "java": 78.0
+        }
+    },
+    {
+        "id": 12,
+        "attendance_rate": 0.7863494531277931,
+        "quiz_attempts": 12,
+        "quiz_score_avg": 91.13337087884152,
+        "time_spent_on_platform": 45,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "artificial_intelligence": 94.0,
+            "database_management": 81.0
+        }
+    },
+    {
+        "id": 13,
+        "attendance_rate": 0.37703634716937373,
+        "quiz_attempts": 9,
+        "quiz_score_avg": 75.62295662977493,
+        "time_spent_on_platform": 13,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "web_development": 70.0,
+            "python": 63.0,
+            "java": 43.0,
+            "artificial_intelligence": 78.0
+        }
+    },
+    {
+        "id": 14,
+        "attendance_rate": 0.5262420524145286,
+        "quiz_attempts": 8,
+        "quiz_score_avg": 78.66604273923478,
+        "time_spent_on_platform": 49,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "database_management": 21.0,
+            "artificial_intelligence": 22.0
+        }
+    },
+    {
+        "id": 15,
+        "attendance_rate": 0.5106148168717387,
+        "quiz_attempts": 1,
+        "quiz_score_avg": 94.8757266776918,
+        "time_spent_on_platform": 49,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "web_development": 20.0,
+            "artificial_intelligence": 38.0,
+            "database_management": 21.0
+        }
+    },
+    {
+        "id": 16,
+        "attendance_rate": 0.6716542083219954,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 94.21077497608303,
+        "time_spent_on_platform": 32,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "java": 57.0,
+            "artificial_intelligence": 43.0,
+            "web_development": 88.0,
+            "python": 89.0,
+            "database_management": 30.0
+        }
+    },
+    {
+        "id": 17,
+        "attendance_rate": 0.8715023112535687,
+        "quiz_attempts": 1,
+        "quiz_score_avg": 48.289464918098616,
+        "time_spent_on_platform": 6,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "artificial_intelligence": 38.0,
+            "java": 86.0,
+            "database_management": 38.0,
+            "web_development": 39.0
+        }
+    },
+    {
+        "id": 18,
+        "attendance_rate": 0.7516209532866149,
+        "quiz_attempts": 4,
+        "quiz_score_avg": 91.72877954692822,
+        "time_spent_on_platform": 40,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "java": 69.0,
+            "python": 42.0,
+            "web_development": 50.0
+        }
+    },
+    {
+        "id": 19,
+        "attendance_rate": 0.9141375473666866,
+        "quiz_attempts": 3,
+        "quiz_score_avg": 52.57025119885148,
+        "time_spent_on_platform": 16,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "database_management": 20.0,
+            "java": 67.0,
+            "web_development": 31.0,
+            "python": 88.0,
+            "artificial_intelligence": 56.0
+        }
+    },
+    {
+        "id": 20,
+        "attendance_rate": 0.9178454402325378,
+        "quiz_attempts": 7,
+        "quiz_score_avg": 58.64663850767854,
+        "time_spent_on_platform": 35,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "artificial_intelligence": 52.0,
+            "web_development": 43.0,
+            "java": 94.0,
+            "python": 91.0,
+            "database_management": 55.0
+        }
+    },
+    {
+        "id": 21,
+        "attendance_rate": 0.9289879319689553,
+        "quiz_attempts": 4,
+        "quiz_score_avg": 71.937764179005,
+        "time_spent_on_platform": 48,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "web_development": 85.0,
+            "java": 73.0
+        }
+    },
+    {
+        "id": 22,
+        "attendance_rate": 0.6138969000903731,
+        "quiz_attempts": 13,
+        "quiz_score_avg": 52.33481202033079,
+        "time_spent_on_platform": 33,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "java": 36.0,
+            "artificial_intelligence": 52.0
+        }
+    },
+    {
+        "id": 23,
+        "attendance_rate": 0.6797781613884295,
+        "quiz_attempts": 11,
+        "quiz_score_avg": 60.224369168268844,
+        "time_spent_on_platform": 22,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "artificial_intelligence": 46.0,
+            "python": 46.0,
+            "java": 40.0
+        }
+    },
+    {
+        "id": 24,
+        "attendance_rate": 0.6518459651736345,
+        "quiz_attempts": 12,
+        "quiz_score_avg": 76.79082328147048,
+        "time_spent_on_platform": 33,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "artificial_intelligence": 54.0,
+            "java": 83.0,
+            "database_management": 68.0,
+            "python": 36.0,
+            "web_development": 63.0
+        }
+    },
+    {
+        "id": 25,
+        "attendance_rate": 0.95832100904704,
+        "quiz_attempts": 13,
+        "quiz_score_avg": 55.375818798821726,
+        "time_spent_on_platform": 6,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "java": 65.0,
+            "database_management": 72.0,
+            "python": 79.0,
+            "web_development": 82.0,
+            "artificial_intelligence": 51.0
+        }
+    },
+    {
+        "id": 26,
+        "attendance_rate": 0.8957956700617997,
+        "quiz_attempts": 3,
+        "quiz_score_avg": 49.32210106773509,
+        "time_spent_on_platform": 25,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "artificial_intelligence": 51.0,
+            "python": 66.0,
+            "web_development": 42.0,
+            "database_management": 85.0
+        }
+    },
+    {
+        "id": 27,
+        "attendance_rate": 0.47791455434881713,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 88.25551895603755,
+        "time_spent_on_platform": 17,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "python": 61.0,
+            "artificial_intelligence": 45.0
+        }
+    },
+    {
+        "id": 28,
+        "attendance_rate": 0.8670793762754265,
+        "quiz_attempts": 9,
+        "quiz_score_avg": 73.63325409761242,
+        "time_spent_on_platform": 7,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "database_management": 35.0,
+            "java": 33.0,
+            "artificial_intelligence": 34.0,
+            "python": 85.0,
+            "web_development": 51.0
+        }
+    },
+    {
+        "id": 29,
+        "attendance_rate": 0.7047960986973217,
+        "quiz_attempts": 6,
+        "quiz_score_avg": 58.04839671111026,
+        "time_spent_on_platform": 22,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "web_development": 34.0,
+            "database_management": 73.0,
+            "java": 79.0
+        }
+    },
+    {
+        "id": 30,
+        "attendance_rate": 0.5286558692572286,
+        "quiz_attempts": 8,
+        "quiz_score_avg": 82.3496454204236,
+        "time_spent_on_platform": 44,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "database_management": 66.0,
+            "web_development": 74.0
+        }
+    },
+    {
+        "id": 31,
+        "attendance_rate": 0.39684716469246095,
+        "quiz_attempts": 13,
+        "quiz_score_avg": 93.32452769127875,
+        "time_spent_on_platform": 42,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "java": 77.0,
+            "web_development": 74.0,
+            "database_management": 81.0,
+            "python": 42.0
+        }
+    },
+    {
+        "id": 32,
+        "attendance_rate": 0.5998201324580754,
+        "quiz_attempts": 12,
+        "quiz_score_avg": 62.49241194278484,
+        "time_spent_on_platform": 1,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "java": 20.0,
+            "database_management": 35.0,
+            "web_development": 80.0
+        }
+    },
+    {
+        "id": 33,
+        "attendance_rate": 0.8165278416870378,
+        "quiz_attempts": 5,
+        "quiz_score_avg": 73.64464104288938,
+        "time_spent_on_platform": 3,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "web_development": 48.0,
+            "python": 88.0,
+            "java": 66.0
+        }
+    },
+    {
+        "id": 34,
+        "attendance_rate": 0.32851016162327906,
+        "quiz_attempts": 14,
+        "quiz_score_avg": 93.87307907418297,
+        "time_spent_on_platform": 5,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "python": 52.0,
+            "database_management": 42.0,
+            "artificial_intelligence": 29.0,
+            "web_development": 88.0,
+            "java": 53.0
+        }
+    },
+    {
+        "id": 35,
+        "attendance_rate": 0.48262553633919975,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 74.422295364283,
+        "time_spent_on_platform": 32,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "python": 51.0,
+            "java": 43.0,
+            "database_management": 31.0,
+            "artificial_intelligence": 69.0,
+            "web_development": 54.0
+        }
+    },
+    {
+        "id": 36,
+        "attendance_rate": 0.7503017529096472,
+        "quiz_attempts": 1,
+        "quiz_score_avg": 84.61622972048016,
+        "time_spent_on_platform": 43,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "web_development": 93.0,
+            "java": 62.0,
+            "python": 63.0,
+            "artificial_intelligence": 48.0,
+            "database_management": 32.0
+        }
+    },
+    {
+        "id": 37,
+        "attendance_rate": 0.45021238379586187,
+        "quiz_attempts": 14,
+        "quiz_score_avg": 41.002200410835236,
+        "time_spent_on_platform": 35,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "database_management": 93.0,
+            "web_development": 53.0
+        }
+    },
+    {
+        "id": 38,
+        "attendance_rate": 0.48248616976513214,
+        "quiz_attempts": 7,
+        "quiz_score_avg": 46.49906551919109,
+        "time_spent_on_platform": 45,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "java": 55.0,
+            "database_management": 29.0
+        }
+    },
+    {
+        "id": 39,
+        "attendance_rate": 0.596429659615683,
+        "quiz_attempts": 8,
+        "quiz_score_avg": 84.37591065969951,
+        "time_spent_on_platform": 49,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "web_development": 43.0,
+            "database_management": 42.0,
+            "artificial_intelligence": 81.0,
+            "java": 56.0,
+            "python": 31.0
+        }
+    },
+    {
+        "id": 40,
+        "attendance_rate": 0.6002958191625127,
+        "quiz_attempts": 13,
+        "quiz_score_avg": 80.6949818246056,
+        "time_spent_on_platform": 35,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "python": 32.0,
+            "database_management": 78.0,
+            "java": 38.0
+        }
+    },
+    {
+        "id": 41,
+        "attendance_rate": 0.5724411751139141,
+        "quiz_attempts": 12,
+        "quiz_score_avg": 92.71978232857592,
+        "time_spent_on_platform": 19,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "artificial_intelligence": 71.0,
+            "web_development": 35.0
+        }
+    },
+    {
+        "id": 42,
+        "attendance_rate": 0.6139118653848238,
+        "quiz_attempts": 3,
+        "quiz_score_avg": 73.13425092456154,
+        "time_spent_on_platform": 21,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "java": 61.0,
+            "python": 77.0
+        }
+    },
+    {
+        "id": 43,
+        "attendance_rate": 0.34029113201165095,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 64.28417757553574,
+        "time_spent_on_platform": 23,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "artificial_intelligence": 28.0,
+            "python": 93.0,
+            "web_development": 77.0,
+            "java": 36.0
+        }
+    },
+    {
+        "id": 44,
+        "attendance_rate": 0.37078587328595314,
+        "quiz_attempts": 7,
+        "quiz_score_avg": 63.435031127581766,
+        "time_spent_on_platform": 40,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "artificial_intelligence": 24.0,
+            "python": 48.0
+        }
+    },
+    {
+        "id": 45,
+        "attendance_rate": 0.35938639985963433,
+        "quiz_attempts": 3,
+        "quiz_score_avg": 71.97179794747302,
+        "time_spent_on_platform": 45,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "java": 64.0,
+            "web_development": 23.0,
+            "database_management": 55.0
+        }
+    },
+    {
+        "id": 46,
+        "attendance_rate": 0.5633817098716409,
+        "quiz_attempts": 3,
+        "quiz_score_avg": 82.74308037600903,
+        "time_spent_on_platform": 39,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "artificial_intelligence": 86.0,
+            "web_development": 64.0,
+            "python": 32.0
+        }
+    },
+    {
+        "id": 47,
+        "attendance_rate": 0.583641460746992,
+        "quiz_attempts": 14,
+        "quiz_score_avg": 43.09668016250105,
+        "time_spent_on_platform": 28,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "java": 81.0,
+            "python": 82.0,
+            "web_development": 44.0,
+            "database_management": 75.0
+        }
+    },
+    {
+        "id": 48,
+        "attendance_rate": 0.6698590849080464,
+        "quiz_attempts": 5,
+        "quiz_score_avg": 92.97723966923363,
+        "time_spent_on_platform": 44,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "java": 94.0,
+            "python": 55.0,
+            "database_management": 38.0,
+            "artificial_intelligence": 39.0,
+            "web_development": 76.0
+        }
+    },
+    {
+        "id": 49,
+        "attendance_rate": 0.6661684909191041,
+        "quiz_attempts": 9,
+        "quiz_score_avg": 51.92450086225702,
+        "time_spent_on_platform": 15,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "database_management": 35.0,
+            "artificial_intelligence": 76.0
+        }
+    },
+    {
+        "id": 50,
+        "attendance_rate": 0.9406780391683744,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 92.27263162421073,
+        "time_spent_on_platform": 8,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "web_development": 55.0,
+            "database_management": 27.0,
+            "java": 77.0,
+            "artificial_intelligence": 79.0,
+            "python": 69.0
+        }
+    },
+    {
+        "id": 51,
+        "attendance_rate": 0.4861565474749673,
+        "quiz_attempts": 5,
+        "quiz_score_avg": 93.59171442163915,
+        "time_spent_on_platform": 27,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "java": 48.0,
+            "database_management": 32.0,
+            "python": 65.0,
+            "web_development": 54.0
+        }
+    },
+    {
+        "id": 52,
+        "attendance_rate": 0.8757760700462183,
+        "quiz_attempts": 2,
+        "quiz_score_avg": 62.91514817561635,
+        "time_spent_on_platform": 5,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "artificial_intelligence": 24.0,
+            "database_management": 52.0
+        }
+    },
+    {
+        "id": 53,
+        "attendance_rate": 0.8443215986146579,
+        "quiz_attempts": 2,
+        "quiz_score_avg": 94.30018711232194,
+        "time_spent_on_platform": 49,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "python": 78.0,
+            "web_development": 46.0
+        }
+    },
+    {
+        "id": 54,
+        "attendance_rate": 0.6983570284160233,
+        "quiz_attempts": 1,
+        "quiz_score_avg": 65.77812378872336,
+        "time_spent_on_platform": 35,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "artificial_intelligence": 88.0,
+            "java": 24.0
+        }
+    },
+    {
+        "id": 55,
+        "attendance_rate": 0.9976457859517338,
+        "quiz_attempts": 5,
+        "quiz_score_avg": 72.18322427790096,
+        "time_spent_on_platform": 37,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "web_development": 92.0,
+            "java": 20.0,
+            "python": 70.0
+        }
+    },
+    {
+        "id": 56,
+        "attendance_rate": 0.49231225791813615,
+        "quiz_attempts": 4,
+        "quiz_score_avg": 52.57535430269045,
+        "time_spent_on_platform": 49,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "artificial_intelligence": 22.0,
+            "database_management": 69.0,
+            "python": 31.0,
+            "web_development": 84.0,
+            "java": 73.0
+        }
+    },
+    {
+        "id": 57,
+        "attendance_rate": 0.9775816358078762,
+        "quiz_attempts": 14,
+        "quiz_score_avg": 88.21594814620897,
+        "time_spent_on_platform": 17,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "python": 94.0,
+            "database_management": 70.0,
+            "java": 57.0,
+            "artificial_intelligence": 83.0
+        }
+    },
+    {
+        "id": 58,
+        "attendance_rate": 0.31018126596751733,
+        "quiz_attempts": 6,
+        "quiz_score_avg": 73.44483172480369,
+        "time_spent_on_platform": 18,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "artificial_intelligence": 71.0,
+            "java": 57.0,
+            "python": 49.0,
+            "web_development": 70.0
+        }
+    },
+    {
+        "id": 59,
+        "attendance_rate": 0.7883493100454243,
+        "quiz_attempts": 13,
+        "quiz_score_avg": 48.08904145109709,
+        "time_spent_on_platform": 17,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "database_management": 25.0,
+            "java": 72.0
+        }
+    },
+    {
+        "id": 60,
+        "attendance_rate": 0.54318938575779,
+        "quiz_attempts": 14,
+        "quiz_score_avg": 74.83704698741991,
+        "time_spent_on_platform": 48,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "web_development": 94.0,
+            "java": 35.0,
+            "python": 27.0,
+            "database_management": 23.0
+        }
+    },
+    {
+        "id": 61,
+        "attendance_rate": 0.4273160590794014,
+        "quiz_attempts": 8,
+        "quiz_score_avg": 62.64136678966405,
+        "time_spent_on_platform": 32,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "database_management": 70.0,
+            "artificial_intelligence": 38.0,
+            "java": 40.0,
+            "python": 24.0
+        }
+    },
+    {
+        "id": 62,
+        "attendance_rate": 0.5415578394756707,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 49.73557663522108,
+        "time_spent_on_platform": 21,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "python": 53.0,
+            "database_management": 68.0
+        }
+    },
+    {
+        "id": 63,
+        "attendance_rate": 0.6523920895983998,
+        "quiz_attempts": 13,
+        "quiz_score_avg": 57.687052057401594,
+        "time_spent_on_platform": 26,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "web_development": 82.0,
+            "python": 67.0,
+            "database_management": 80.0,
+            "java": 45.0
+        }
+    },
+    {
+        "id": 64,
+        "attendance_rate": 0.9078107749249107,
+        "quiz_attempts": 8,
+        "quiz_score_avg": 81.15428297110121,
+        "time_spent_on_platform": 15,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "artificial_intelligence": 21.0,
+            "web_development": 45.0,
+            "database_management": 33.0,
+            "python": 78.0
+        }
+    },
+    {
+        "id": 65,
+        "attendance_rate": 0.47670586104081447,
+        "quiz_attempts": 7,
+        "quiz_score_avg": 77.7941027971832,
+        "time_spent_on_platform": 23,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "web_development": 57.0,
+            "database_management": 34.0,
+            "java": 83.0,
+            "artificial_intelligence": 47.0
+        }
+    },
+    {
+        "id": 66,
+        "attendance_rate": 0.3140498384444084,
+        "quiz_attempts": 9,
+        "quiz_score_avg": 86.2390492232862,
+        "time_spent_on_platform": 22,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "java": 44.0,
+            "database_management": 87.0,
+            "web_development": 29.0
+        }
+    },
+    {
+        "id": 67,
+        "attendance_rate": 0.8524198670251368,
+        "quiz_attempts": 13,
+        "quiz_score_avg": 66.37701559648376,
+        "time_spent_on_platform": 36,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "python": 61.0,
+            "web_development": 60.0,
+            "artificial_intelligence": 25.0
+        }
+    },
+    {
+        "id": 68,
+        "attendance_rate": 0.9297531780015085,
+        "quiz_attempts": 2,
+        "quiz_score_avg": 53.439423550556,
+        "time_spent_on_platform": 45,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "database_management": 40.0,
+            "java": 89.0
+        }
+    },
+    {
+        "id": 69,
+        "attendance_rate": 0.5557497737718403,
+        "quiz_attempts": 4,
+        "quiz_score_avg": 86.79496348098805,
+        "time_spent_on_platform": 30,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "java": 50.0,
+            "web_development": 59.0,
+            "python": 55.0,
+            "database_management": 43.0,
+            "artificial_intelligence": 25.0
+        }
+    },
+    {
+        "id": 70,
+        "attendance_rate": 0.5784989193320191,
+        "quiz_attempts": 12,
+        "quiz_score_avg": 90.45675871970424,
+        "time_spent_on_platform": 15,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "database_management": 81.0,
+            "web_development": 76.0,
+            "python": 85.0
+        }
+    },
+    {
+        "id": 71,
+        "attendance_rate": 0.6897340251097508,
+        "quiz_attempts": 8,
+        "quiz_score_avg": 66.21407162695266,
+        "time_spent_on_platform": 45,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "artificial_intelligence": 39.0,
+            "python": 31.0
+        }
+    },
+    {
+        "id": 72,
+        "attendance_rate": 0.38038577731744244,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 82.22787257935613,
+        "time_spent_on_platform": 38,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "java": 22.0,
+            "python": 52.0,
+            "artificial_intelligence": 25.0
+        }
+    },
+    {
+        "id": 73,
+        "attendance_rate": 0.5356229947357444,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 70.17317148659842,
+        "time_spent_on_platform": 10,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "artificial_intelligence": 84.0,
+            "database_management": 82.0,
+            "java": 92.0
+        }
+    },
+    {
+        "id": 74,
+        "attendance_rate": 0.8321595019227805,
+        "quiz_attempts": 11,
+        "quiz_score_avg": 66.02414105785408,
+        "time_spent_on_platform": 38,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "python": 69.0,
+            "database_management": 94.0,
+            "java": 28.0,
+            "web_development": 53.0
+        }
+    },
+    {
+        "id": 75,
+        "attendance_rate": 0.4268631463159621,
+        "quiz_attempts": 3,
+        "quiz_score_avg": 90.95471829743411,
+        "time_spent_on_platform": 22,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "java": 33.0,
+            "artificial_intelligence": 79.0,
+            "database_management": 49.0,
+            "python": 54.0,
+            "web_development": 56.0
+        }
+    },
+    {
+        "id": 76,
+        "attendance_rate": 0.8702023041619675,
+        "quiz_attempts": 11,
+        "quiz_score_avg": 74.85672100460974,
+        "time_spent_on_platform": 4,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "python": 91.0,
+            "database_management": 58.0
+        }
+    },
+    {
+        "id": 77,
+        "attendance_rate": 0.7996477183987282,
+        "quiz_attempts": 3,
+        "quiz_score_avg": 74.32558493000107,
+        "time_spent_on_platform": 33,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "java": 85.0,
+            "database_management": 72.0,
+            "python": 70.0,
+            "web_development": 58.0
+        }
+    },
+    {
+        "id": 78,
+        "attendance_rate": 0.38182862849585486,
+        "quiz_attempts": 6,
+        "quiz_score_avg": 58.30486822518664,
+        "time_spent_on_platform": 8,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "java": 52.0,
+            "artificial_intelligence": 46.0,
+            "web_development": 55.0,
+            "database_management": 48.0,
+            "python": 57.0
+        }
+    },
+    {
+        "id": 79,
+        "attendance_rate": 0.8266821840271759,
+        "quiz_attempts": 13,
+        "quiz_score_avg": 53.66690268979562,
+        "time_spent_on_platform": 33,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "python": 93.0,
+            "database_management": 57.0,
+            "artificial_intelligence": 32.0,
+            "web_development": 50.0,
+            "java": 66.0
+        }
+    },
+    {
+        "id": 80,
+        "attendance_rate": 0.8925166042141628,
+        "quiz_attempts": 8,
+        "quiz_score_avg": 73.21768296398818,
+        "time_spent_on_platform": 15,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "python": 64.0,
+            "java": 21.0,
+            "database_management": 46.0,
+            "artificial_intelligence": 55.0,
+            "web_development": 55.0
+        }
+    },
+    {
+        "id": 81,
+        "attendance_rate": 0.8013253523130666,
+        "quiz_attempts": 11,
+        "quiz_score_avg": 59.013279642715574,
+        "time_spent_on_platform": 11,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "artificial_intelligence": 32.0,
+            "python": 81.0,
+            "database_management": 79.0
+        }
+    },
+    {
+        "id": 82,
+        "attendance_rate": 0.7150740336811751,
+        "quiz_attempts": 12,
+        "quiz_score_avg": 71.0823250974065,
+        "time_spent_on_platform": 4,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "artificial_intelligence": 50.0,
+            "java": 28.0,
+            "database_management": 70.0,
+            "python": 48.0,
+            "web_development": 59.0
+        }
+    },
+    {
+        "id": 83,
+        "attendance_rate": 0.888307742386296,
+        "quiz_attempts": 11,
+        "quiz_score_avg": 64.79616542722727,
+        "time_spent_on_platform": 46,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "database_management": 76.0,
+            "artificial_intelligence": 20.0
+        }
+    },
+    {
+        "id": 84,
+        "attendance_rate": 0.9089274534434897,
+        "quiz_attempts": 7,
+        "quiz_score_avg": 52.506759148241194,
+        "time_spent_on_platform": 15,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "database_management": 71.0,
+            "java": 76.0,
+            "python": 45.0,
+            "web_development": 60.0
+        }
+    },
+    {
+        "id": 85,
+        "attendance_rate": 0.3799871100389814,
+        "quiz_attempts": 4,
+        "quiz_score_avg": 69.55675816158576,
+        "time_spent_on_platform": 11,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "python": 36.0,
+            "artificial_intelligence": 62.0,
+            "web_development": 78.0
+        }
+    },
+    {
+        "id": 86,
+        "attendance_rate": 0.6167076612928853,
+        "quiz_attempts": 3,
+        "quiz_score_avg": 53.65245435164336,
+        "time_spent_on_platform": 25,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "java": 48.0,
+            "database_management": 82.0,
+            "artificial_intelligence": 41.0,
+            "python": 45.0,
+            "web_development": 47.0
+        }
+    },
+    {
+        "id": 87,
+        "attendance_rate": 0.4488765490388584,
+        "quiz_attempts": 1,
+        "quiz_score_avg": 49.79197817783633,
+        "time_spent_on_platform": 20,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "artificial_intelligence": 82.0,
+            "database_management": 80.0
+        }
+    },
+    {
+        "id": 88,
+        "attendance_rate": 0.4291240099931992,
+        "quiz_attempts": 7,
+        "quiz_score_avg": 72.74617595260241,
+        "time_spent_on_platform": 13,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "artificial_intelligence": 51.0,
+            "java": 49.0,
+            "python": 48.0,
+            "web_development": 68.0
+        }
+    },
+    {
+        "id": 89,
+        "attendance_rate": 0.3255847674936664,
+        "quiz_attempts": 14,
+        "quiz_score_avg": 86.0110647310783,
+        "time_spent_on_platform": 19,
+        "login_frequency_per_week": 1,
+        "subjects": {
+            "artificial_intelligence": 57.0,
+            "python": 70.0
+        }
+    },
+    {
+        "id": 90,
+        "attendance_rate": 0.40866817215149875,
+        "quiz_attempts": 1,
+        "quiz_score_avg": 58.389954622076516,
+        "time_spent_on_platform": 39,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "artificial_intelligence": 53.0,
+            "python": 74.0,
+            "database_management": 51.0,
+            "web_development": 69.0,
+            "java": 26.0
+        }
+    },
+    {
+        "id": 91,
+        "attendance_rate": 0.761246759337106,
+        "quiz_attempts": 1,
+        "quiz_score_avg": 70.3447427392637,
+        "time_spent_on_platform": 3,
+        "login_frequency_per_week": 6,
+        "subjects": {
+            "database_management": 86.0,
+            "artificial_intelligence": 70.0,
+            "java": 27.0,
+            "python": 53.0
+        }
+    },
+    {
+        "id": 92,
+        "attendance_rate": 0.8637204771505336,
+        "quiz_attempts": 8,
+        "quiz_score_avg": 79.72468125206126,
+        "time_spent_on_platform": 46,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "database_management": 33.0,
+            "java": 74.0,
+            "artificial_intelligence": 67.0,
+            "web_development": 26.0,
+            "python": 93.0
+        }
+    },
+    {
+        "id": 93,
+        "attendance_rate": 0.35985597159812766,
+        "quiz_attempts": 7,
+        "quiz_score_avg": 86.64704525067859,
+        "time_spent_on_platform": 48,
+        "login_frequency_per_week": 4,
+        "subjects": {
+            "web_development": 20.0,
+            "database_management": 66.0,
+            "java": 88.0,
+            "artificial_intelligence": 39.0
+        }
+    },
+    {
+        "id": 94,
+        "attendance_rate": 0.5351061000048846,
+        "quiz_attempts": 2,
+        "quiz_score_avg": 59.96825667072998,
+        "time_spent_on_platform": 12,
+        "login_frequency_per_week": 3,
+        "subjects": {
+            "database_management": 72.0,
+            "artificial_intelligence": 63.0
+        }
+    },
+    {
+        "id": 95,
+        "attendance_rate": 0.4536573675566711,
+        "quiz_attempts": 10,
+        "quiz_score_avg": 81.99831867878684,
+        "time_spent_on_platform": 24,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "artificial_intelligence": 33.0,
+            "python": 28.0,
+            "web_development": 59.0
+        }
+    },
+    {
+        "id": 96,
+        "attendance_rate": 0.7891920972126331,
+        "quiz_attempts": 9,
+        "quiz_score_avg": 54.18382269882613,
+        "time_spent_on_platform": 22,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "database_management": 56.0,
+            "artificial_intelligence": 94.0,
+            "web_development": 89.0
+        }
+    },
+    {
+        "id": 97,
+        "attendance_rate": 0.9400091645923492,
+        "quiz_attempts": 5,
+        "quiz_score_avg": 84.82799356213513,
+        "time_spent_on_platform": 41,
+        "login_frequency_per_week": 5,
+        "subjects": {
+            "database_management": 46.0,
+            "java": 76.0,
+            "python": 50.0
+        }
+    },
+    {
+        "id": 98,
+        "attendance_rate": 0.9117230542937607,
+        "quiz_attempts": 8,
+        "quiz_score_avg": 53.79018633088788,
+        "time_spent_on_platform": 45,
+        "login_frequency_per_week": 0,
+        "subjects": {
+            "database_management": 81.0,
+            "web_development": 65.0
+        }
+    },
+    {
+        "id": 99,
+        "attendance_rate": 0.3328761767425385,
+        "quiz_attempts": 12,
+        "quiz_score_avg": 92.72449475222713,
+        "time_spent_on_platform": 1,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "web_development": 40.0,
+            "artificial_intelligence": 30.0
+        }
+    },
+    {
+        "id": 100,
+        "attendance_rate": 0.50208561573949,
+        "quiz_attempts": 4,
+        "quiz_score_avg": 79.5475247851335,
+        "time_spent_on_platform": 39,
+        "login_frequency_per_week": 2,
+        "subjects": {
+            "artificial_intelligence": 41.0,
+            "web_development": 88.0,
+            "python": 75.0
+        }
+    }
+]

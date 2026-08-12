@@ -1,0 +1,13 @@
+# Firebase / Google Cloud credentials
+suca-backend/teacher_backend/utils/firebase-adminsdk.json
+suca-backend/serviceAccountKey.json
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment / secrets
+.env
+*.env
+**/.env*

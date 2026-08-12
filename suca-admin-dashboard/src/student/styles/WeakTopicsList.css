@@ -1,0 +1,137 @@
+/* WeakTopicsList.css */
+
+.weak-topics-container {
+  font-family: 'Inter', -apple-system, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.weak-topics-header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.weak-topics-title-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.weak-topics-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #FF3B30;
+  color: white;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.weak-topics-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1C1C1E;
+}
+
+.weak-topics-subtitle {
+  margin: 0;
+  font-size: 15px;
+  color: #636366;
+  font-weight: 400;
+}
+
+.weak-topics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.weak-topic-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid #F2F2F7;
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.weak-topic-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  border-color: #E5E5EA;
+}
+
+.weak-topic-content {
+  margin-bottom: 16px;
+}
+
+.weak-topic-badge {
+  display: inline-block;
+  background: #FF3B30;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.weak-topic-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1C1C1E;
+  line-height: 1.4;
+}
+
+.weak-topic-action {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #007AFF;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.weak-topic-action:hover {
+  color: #0062CC;
+}
+
+.action-arrow {
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.weak-topic-action:hover .action-arrow {
+  transform: translateX(2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .weak-topics-title {
+    font-size: 20px;
+  }
+  
+  .weak-topics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .weak-topic-card {
+    padding: 16px;
+  }
+}

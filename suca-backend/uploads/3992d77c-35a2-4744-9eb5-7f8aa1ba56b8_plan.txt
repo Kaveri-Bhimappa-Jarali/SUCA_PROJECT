@@ -1,0 +1,189 @@
+1) Timetable: What happens + what you get as output
+ Admin/Teacher adds timetable periods
+
+Input: Admin fills a form:
+
+Class: class-a
+
+Day: mon
+
+Period 1: 09:00–09:45, Math, Teacher T001
+
+Period 2: 09:45–10:30, English, Teacher T002
+
+What gets saved in DB (timetables):
+Each period is saved as one document.
+
+Example saved record (output in Swagger after POST):
+{
+  "timetableId": "TT_1001",
+  "class": "class-a",
+  "dayOfWeek": "mon",
+  "periodNumber": 1,
+  "startTime": "09:00",
+  "endTime": "09:45",
+  "subject": "Math",
+  "teacherUserId": "T001",
+  "room": "101",
+  "isActive": true,
+  "createdByUserId": "A001",
+  "createdAt": "2026-01-28T10:20:00Z",
+  "updatedAt": "2026-01-28T10:20:00Z"
+}
+
+So if Monday has 6 periods → DB will have 6 documents.
+tudent views timetable (read-only)
+
+Student logs in → backend knows student class from profile (class-a)
+
+Student hits:
+GET /api/timetables/class/class-a
+
+Output:
+List of all periods (usually grouped by day in UI)
+[
+  {
+    "dayOfWeek": "mon",
+    "periodNumber": 1,
+    "startTime": "09:00",
+    "endTime": "09:45",
+    "subject": "Math",
+    "teacherUserId": "T001"
+  },
+  {
+    "dayOfWeek": "mon",
+    "periodNumber": 2,
+    "startTime": "09:45",
+    "endTime": "10:30",
+    "subject": "English",
+    "teacherUserId": "T002"
+  }
+]
+
+UI output (student):
+
+Monday
+
+09:00–09:45 Math (T001)
+
+09:45–10:30 English (T002)
+
+✅ Teacher views “My timetable”
+
+Teacher logs in (teacher userId is known)
+
+Teacher hits:
+GET /api/timetables/teacher/me
+
+Output:
+Teacher’s periods across classes:
+
+[
+  {
+    "class": "class-a",
+    "dayOfWeek": "mon",
+    "periodNumber": 1,
+    "startTime": "09:00",
+    "endTime": "09:45",
+    "subject": "Math"
+  },
+  {
+    "class": "class-b",
+    "dayOfWeek": "tue",
+    "periodNumber": 3,
+    "startTime": "10:45",
+    "endTime": "11:30",
+    "subject": "Math"
+  }
+]
+
+
+UI output (teacher):
+
+Monday: Period 1 — Class A — Math
+
+Tuesday: Period 3 — Class B — Math
+2) Academic Calendar: What happens + output
+✅ Admin/Teacher adds calendar events
+
+Admin creates:
+
+Holiday: “Republic Day”
+
+Exam: “Unit Test”
+
+Event: “Sports Day”
+Target can be:
+
+school-wide OR class-specific
+
+Saved in DB (academic_events) like:
+
+{
+  "eventId": "EV_2001",
+  "title": "Unit Test",
+  "eventType": "exam",
+  "startDate": "2026-02-10",
+  "endDate": "2026-02-12",
+  "isAllDay": true,
+  "targetType": "class",
+  "targetClass": "class-a",
+  "reminderEnabled": true,
+  "createdByUserId": "T001",
+  "createdByRole": "teacher",
+  "createdAt": "2026-01-28T10:30:00Z",
+  "updatedAt": "2026-01-28T10:30:00Z"
+}
+
+✅ Student views monthly calendar
+
+Student opens calendar month: February 2026
+
+Frontend calls:
+GET /api/academic-events/month?year=2026&month=2&class=class-a
+
+Backend returns:
+
+All school events for Feb 2026
+
+Plus class-a events for Feb 2026
+
+Output example:
+
+[
+  { "title": "Republic Day", "eventType": "holiday", "startDate": "2026-02-01", "targetType": "school" },
+  { "title": "Unit Test", "eventType": "exam", "startDate": "2026-02-10", "endDate": "2026-02-12", "targetType": "class", "targetClass": "class-a" },
+  { "title": "Sports Day", "eventType": "event", "startDate": "2026-02-20", "targetType": "school" }
+]
+
+
+UI output (monthly calendar):
+
+Feb 1 → Holiday marker
+
+Feb 10–12 → Exam marker across 3 days
+
+Feb 20 → Event marker
+
+Clicking a date shows event list.
+
+3) “Reminder toggle” output (UI level)
+
+When Admin/Teacher enables reminder:
+reminderEnabled = true
+
+Output: it simply gets stored in DB and shown in UI as ON ✅
+
+Phase-1:
+
+No push notification is sent
+
+No email is sent
+
+It’s just stored for “future integration” 
+
+phase1_database_schema
+
+So overall “how it works” in one line
+
+✅ Admin/Teacher creates timetable + events → saved in MongoDB → Student/Teacher fetch based on class/userId → UI shows timetable list + monthly calendar.

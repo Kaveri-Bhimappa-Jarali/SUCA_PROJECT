@@ -1,0 +1,51 @@
+student_id,name,department,year,semester,mobile_no,engagement_score,assignment_submission_count,course_code,course_name,marks,cgpa,attendance
+UGCS91979,Carol Hunter,CSE,2,3,+1-369-930-2525x5237,56.73,5,CS101,Artificial Intelligence & Machine Learning,86/100,8.93,94.84
+UGCS61124,Aaron Gonzalez,CSE,3,5,+1-962-203-3852x987,56.0,9,CS102,Java Programming,50/100,6.3,79.47
+UGCS18396,Melissa Ballard,CSE,2,3,(356)447-1191,67.19,10,CS101,Artificial Intelligence & Machine Learning,77/100,8.01,78.61
+UGCS22295,Susan Johnson,CSE,4,7,001-589-872-6707x51662,97.77,7,CS101,Artificial Intelligence & Machine Learning,66/100,7.17,98.26
+UGCS57105,Courtney Glover,CSE,4,7,(946)663-1899,74.51,7,CS102,Java Programming,61/100,6.53,85.88
+UGCS40780,Jillian Dawson,CSE,2,3,985-728-9969,86.99,7,CS103,Database Management Systems,66/100,7.26,94.73
+UGCS69586,Jose West,CSE,2,3,+1-702-815-7542,87.4,7,CS101,Artificial Intelligence & Machine Learning,71/100,7.59,93.92
+UGCS61941,Joshua Hendrix,CSE,3,5,001-337-290-0322x28965,81.65,5,CS102,Java Programming,74/100,8.03,90.62
+UGCS60132,Tina Wallace,CSE,3,5,(639)331-3575x58560,69.41,6,CS103,Database Management Systems,50/100,5.87,88.65
+UGCS35910,Kaitlin Clayton,CSE,3,5,972-830-2470,87.63,3,CS101,Artificial Intelligence & Machine Learning,80/100,8.81,76.55
+UGCS16848,Lisa Miller,CSE,4,7,001-738-338-7746,91.93,10,CS101,Artificial Intelligence & Machine Learning,67/100,7.1,84.31
+UGCS44458,Sandra Phillips,CSE,1,1,664.773.7869x1963,57.78,4,CS103,Database Management Systems,69/100,7.04,97.32
+UGCS49181,Maria Miller,CSE,1,1,(414)553-2988x94446,53.37,10,CS103,Database Management Systems,72/100,7.65,96.86
+UGCS69367,Steven Olson,CSE,1,1,(221)301-9336,67.19,8,CS101,Artificial Intelligence & Machine Learning,69/100,6.57,82.31
+UGCS25151,Caitlin Washington,CSE,1,1,001-544-624-6849x00026,81.86,8,CS102,Java Programming,54/100,6.08,88.27
+UGCS94143,Deanna Ayala,CSE,1,1,811-571-4527,53.28,6,CS103,Database Management Systems,58/100,5.93,86.94
+UGCS41908,Stacey Mason,CSE,2,3,+1-690-770-9365,97.84,7,CS103,Database Management Systems,82/100,8.56,83.22
+UGCS20492,Ashlee Zavala MD,CSE,2,3,3909565294,92.91,5,CS102,Java Programming,74/100,8.3,84.13
+UGCS61763,Michele Lopez,CSE,2,3,(211)831-2867,81.86,10,CS102,Java Programming,55/100,5.04,96.52
+UGCS58650,Brandi Murphy,CSE,1,1,281.843.0228,92.26,10,CS103,Database Management Systems,99/100,9.7,82.2
+UGCS46331,Shawn Williams,CSE,4,7,001-463-896-7970,94.45,5,CS103,Database Management Systems,84/100,8.7,82.97
+UGCS43320,Hannah York,CSE,3,5,215-626-7067x441,51.43,8,CS103,Database Management Systems,88/100,9.07,93.06
+UGCS81550,Jennifer Wilson,CSE,1,1,+1-277-292-2372,65.06,7,CS103,Database Management Systems,88/100,8.95,77.0
+UGCS87229,Judy Sloan,CSE,3,5,(236)945-5475,61.37,8,CS102,Java Programming,50/100,5.45,85.81
+UGCS63783,Kristen Edwards,CSE,2,3,(567)602-9636x632,95.77,8,CS102,Java Programming,57/100,6.2,88.96
+UGCS11345,Christina Sanders,CSE,1,1,(685)940-6046x68828,88.25,10,CS102,Java Programming,66/100,7.14,99.89
+UGCS28741,Kelli Robinson,CSE,2,3,884-536-4562,56.74,9,CS103,Database Management Systems,84/100,9.16,97.19
+UGCS57386,Bethany Martinez,CSE,1,1,6068449488,97.22,7,CS103,Database Management Systems,69/100,7.24,78.48
+UGCS55743,Patricia Roberts,CSE,3,5,+1-341-335-8838x8508,68.84,3,CS102,Java Programming,50/100,5.65,76.13
+UGCS56677,Julia Hill,CSE,4,7,+1-290-590-0033x146,60.45,10,CS103,Database Management Systems,54/100,6.33,98.91
+UGCS91025,Matthew Garcia,CSE,1,1,692.496.9110x38821,89.05,9,CS103,Database Management Systems,82/100,8.93,89.44
+UGCS91489,Roger Harper,CSE,2,3,516.506.2265x7808,81.27,3,CS102,Java Programming,98/100,9.54,95.59
+UGCS28859,Megan Mack,CSE,3,5,643.545.3670,63.53,9,CS102,Java Programming,91/100,9.99,86.31
+UGCS72431,Charles Ferrell,CSE,3,5,385.928.5432x7740,79.63,3,CS103,Database Management Systems,69/100,7.11,77.81
+UGCS57100,Jessica Guzman,CSE,2,3,(225)930-7731,59.4,8,CS103,Database Management Systems,100/100,9.72,85.7
+UGCS56783,Sean Barnes,CSE,4,7,875-773-0595x6752,86.51,9,CS101,Artificial Intelligence & Machine Learning,54/100,5.91,84.0
+UGCS72659,Mrs. Joyce Ellis,CSE,3,5,001-437-992-6988,84.11,6,CS103,Database Management Systems,79/100,7.91,98.96
+UGCS33277,Christina Gomez,CSE,4,7,305.443.3935,76.56,3,CS103,Database Management Systems,58/100,6.16,77.24
+UGCS30314,Brooke Bush,CSE,1,1,(569)821-6604,73.78,3,CS102,Java Programming,82/100,9.23,80.48
+UGCS29021,Lisa Morgan,CSE,3,5,342.936.7516,65.89,3,CS102,Java Programming,65/100,6.54,80.98
+UGCS85802,Mark Goodman,CSE,3,5,726-986-5501x76108,92.9,6,CS102,Java Programming,52/100,5.94,92.31
+UGCS71426,Victoria Jones,CSE,1,1,(528)202-7787x9324,71.82,7,CS101,Artificial Intelligence & Machine Learning,87/100,8.87,85.75
+UGCS90125,Crystal King,CSE,2,3,+1-476-740-6080x4561,95.11,8,CS101,Artificial Intelligence & Machine Learning,68/100,7.24,83.16
+UGCS68123,Amanda Mccall,CSE,4,7,5695760409,94.66,4,CS103,Database Management Systems,89/100,8.9,93.14
+UGCS88607,Gilbert Reese,CSE,1,1,316-494-6980,65.66,10,CS103,Database Management Systems,54/100,5.19,99.62
+UGCS52668,Dale Evans,CSE,1,1,872.489.2775x83385,83.12,3,CS103,Database Management Systems,52/100,5.53,75.56
+UGCS95599,Wendy Ortega,CSE,2,3,2734128012,51.16,4,CS102,Java Programming,70/100,8.14,88.81
+UGCS63534,Andrew Smith,CSE,1,1,704.719.9371,73.9,6,CS102,Java Programming,75/100,8.39,77.0
+UGCS49739,Christopher Kelly,CSE,3,5,+1-735-943-1846,83.34,7,CS101,Artificial Intelligence & Machine Learning,61/100,7.0,86.04
+UGCS84096,Steven Mendoza,CSE,2,3,6545833497,54.63,5,CS102,Java Programming,95/100,9.97,87.01

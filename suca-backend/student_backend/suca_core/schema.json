@@ -1,0 +1,19 @@
+{
+  "student_id": "String",
+  "name": "String",
+  "department": "String",
+  "year": "Integer",
+  "semester": "Integer",
+  "mobile_no": "String", 
+  "engagement_score": "Float",  
+  "assignment_submission_count": "Integer",
+  "courses": [
+    {
+      "course_code": "String",
+      "course_name": "String",
+      "marks": "String",         
+      "cgpa": "Float",         
+      "attendance": "Float"      
+    }
+  ]
+}

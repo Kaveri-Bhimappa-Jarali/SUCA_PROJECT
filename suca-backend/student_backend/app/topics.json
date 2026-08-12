@@ -1,0 +1,104 @@
+{
+  "subjects": [
+    {
+      "name": "Data Structures & Algorithms",
+      "units": [
+        "Introduction to Algorithms & Complexity Analysis",
+        "Arrays, Stacks, Queues & Linked Lists",
+        "Trees & Binary Search Trees",
+        "Graphs & Graph Algorithms",
+        "Hashing & Collision Resolution"
+      ]
+    },
+    {
+      "name": "Computer Networks",
+      "units": [
+        "Network Models & Protocols (TCP/IP)",
+        "Physical & Data Link Layer Protocols",
+        "Network Layer",
+        "Transport & Session Layer",
+        "Application Layer"
+      ]
+    },
+    {
+      "name": "Software Engineering",
+      "units": [
+        "Software Development Life Cycle (SDLC)",
+        "Requirements Engineering",
+        "Software Design",
+        "Software Testing & Quality Assurance",
+        "Agile Methodologies"
+      ]
+    },
+    {
+      "name": "Web Technologies",
+      "units": [
+        "HTML5 & CSS3",
+        "JavaScript & DOM",
+        "Front-End Frameworks",
+        "Back-End Development",
+        "Web Security & Deployment"
+      ]
+    },
+    {
+      "name": "Operating Systems",
+      "units": [
+        "OS Overview & Structures",
+        "Process & Thread Management",
+        "Memory Management",
+        "File Systems",
+        "Virtualization & Cloud"
+      ]
+    },
+    {
+      "name": "Artificial Intelligence & Machine Learning",
+      "units": [
+        "Introduction to AI, State Space Search & Heuristic Search Techniques",
+        "Knowledge Representation & Usage of Predicate Logic",
+        "Linear Regression",
+        "Unsupervised Learning and Clustering",
+        "Perceptron"
+      ]
+    },
+    {
+      "name": "Computer Organization & Architecture",
+      "units": [
+        "Digital Logic & Boolean Algebra",
+        "Computer Architecture & CPU Design",
+        "Instruction Set & Assembly Language",
+        "Memory & Cache Hierarchy",
+        "I/O & Peripheral Devices"
+      ]
+    },
+    {
+      "name": "Java Programming",
+      "units": [
+        "Java Fundamentals & OOP Concepts",
+        "Collections & Generics",
+        "Threads",
+        "JavaFX",
+        "Lambda Expressions"
+      ]
+    },
+    {
+      "name": "Database Management System",
+      "units": [
+        "Introduction to Databases & Entity- Relationship Model",
+        "Relational Model & Relational Algebra",
+        "SQL",
+        "Database Design-1",
+        "Database Design-2 & Transaction Management"
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "units": [
+        "Introduction to Cybersecurity & Threats",
+        "Cryptography & Encryption",
+        "Network Security & Firewalls",
+        "Web Application Security",
+        "Ethical Hacking & Penetration Testing"
+      ]
+    }
+  ]
+}
